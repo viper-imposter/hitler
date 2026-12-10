@@ -2,7 +2,7 @@ from environs import Env
 env = Env()
 env.read_env()
 
-BOT_TOKEN = env.str("BOT_TOKEN")
+BOT_TOKEN = env.str("TOKEN")
 ADMINS = env.list("ADMINS")
 
 
